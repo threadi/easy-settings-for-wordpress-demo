@@ -1,6 +1,6 @@
 {
     "name": "threadi/easys-settings-for-wordpress-demo",
-    "version": "2.2.2",
+    "version": "2.2.3",
     "config": {
       "allow-plugins": {
         "dealerdirect/phpcodesniffer-composer-installer": true,
@@ -23,6 +23,6 @@
       "dealerdirect/phpcodesniffer-composer-installer": "^1.2"
     },
     "require": {
-      "threadi/easy-settings-for-wordpress": "^3.8.3"
+      "threadi/easy-settings-for-wordpress": "^3.12.3"
     }
 }
