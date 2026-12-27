@@ -1,22 +1,22 @@
 # Copyright (C) 2026 Thomas Zwirner
 # This file is distributed under the GPL-2.0-or-later.
-#, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: Easy Settings for WordPress Demo @@VersionNumber@@\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/easy-settings-for-wordpress-demo\n"
-"POT-Creation-Date: 2026-08-16 10:55+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.8\n"
+"POT-Creation-Date: 2026-08-16T08:55:08+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: easy-settings-for-wordpress-demo\n"
 
 #. Plugin Name of the plugin
-#: easy-settings-for-wordpress-demo.php settings.php:653
+#: easy-settings-for-wordpress-demo.php
+#: settings.php:653
 msgid "Easy Settings for WordPress Demo"
 msgstr ""
 
@@ -82,7 +82,10 @@ msgstr ""
 msgid "Close"
 msgstr ""
 
-#: settings.php:105 settings.php:348 settings.php:397 settings.php:410
+#: settings.php:105
+#: settings.php:348
+#: settings.php:397
+#: settings.php:410
 msgid "Checkbox"
 msgstr ""
 
@@ -94,13 +97,23 @@ msgstr ""
 msgid "Checkboxes"
 msgstr ""
 
-#: settings.php:123 settings.php:174 settings.php:211 settings.php:229
-#: settings.php:246 settings.php:374 settings.php:421
+#: settings.php:123
+#: settings.php:174
+#: settings.php:211
+#: settings.php:229
+#: settings.php:246
+#: settings.php:374
+#: settings.php:421
 msgid "First"
 msgstr ""
 
-#: settings.php:126 settings.php:175 settings.php:212 settings.php:230
-#: settings.php:247 settings.php:375 settings.php:427
+#: settings.php:126
+#: settings.php:175
+#: settings.php:212
+#: settings.php:230
+#: settings.php:247
+#: settings.php:375
+#: settings.php:427
 msgid "Second"
 msgstr ""
 
@@ -108,8 +121,13 @@ msgstr ""
 msgid "Could have a description."
 msgstr ""
 
-#: settings.php:130 settings.php:176 settings.php:213 settings.php:231
-#: settings.php:248 settings.php:376 settings.php:432
+#: settings.php:130
+#: settings.php:176
+#: settings.php:213
+#: settings.php:231
+#: settings.php:248
+#: settings.php:376
+#: settings.php:432
 msgid "Third"
 msgstr ""
 
@@ -181,11 +199,14 @@ msgstr ""
 msgid "This allows you to set a permalink slug in the settings."
 msgstr ""
 
-#: settings.php:225 settings.php:370
+#: settings.php:225
+#: settings.php:370
 msgid "Radio"
 msgstr ""
 
-#: settings.php:226 settings.php:243 settings.php:371
+#: settings.php:226
+#: settings.php:243
+#: settings.php:371
 msgid "This allows you to show a set of possible options for a single setting."
 msgstr ""
 
@@ -205,11 +226,14 @@ msgstr ""
 msgid "Choose"
 msgstr ""
 
-#: settings.php:262 settings.php:496 settings.php:529
+#: settings.php:262
+#: settings.php:496
+#: settings.php:529
 msgid "Cancel"
 msgstr ""
 
-#: settings.php:263 settings.php:264
+#: settings.php:263
+#: settings.php:264
 msgid "Choose a page"
 msgstr ""
 
@@ -217,15 +241,20 @@ msgstr ""
 msgid "Please choose a post type you want to set in the settings."
 msgstr ""
 
-#: settings.php:275 settings.php:358
+#: settings.php:275
+#: settings.php:358
 msgid "Text"
 msgstr ""
 
-#: settings.php:276 settings.php:359
+#: settings.php:276
+#: settings.php:359
 msgid "This allows you to add a simple text in the settings."
 msgstr ""
 
-#: settings.php:277 settings.php:289 settings.php:301 settings.php:312
+#: settings.php:277
+#: settings.php:289
+#: settings.php:301
+#: settings.php:312
 #: settings.php:360
 msgid "This is a placeholder"
 msgstr ""
@@ -314,7 +343,9 @@ msgstr ""
 msgid "Fields in first tab"
 msgstr ""
 
-#: settings.php:443 settings.php:455 settings.php:467
+#: settings.php:443
+#: settings.php:455
+#: settings.php:467
 msgid "Field with hint"
 msgstr ""
 
@@ -342,7 +373,8 @@ msgstr ""
 msgid "Import & Export"
 msgstr ""
 
-#: settings.php:478 settings.php:554
+#: settings.php:478
+#: settings.php:554
 msgid "Use import and export of settings"
 msgstr ""
 
@@ -354,7 +386,8 @@ msgstr ""
 msgid "Choose the JSON-file with the settings."
 msgstr ""
 
-#: settings.php:491 settings.php:508
+#: settings.php:491
+#: settings.php:508
 msgid "Import now"
 msgstr ""
 
@@ -374,7 +407,8 @@ msgstr ""
 msgid "You can import this JSON-file in other projects using this WordPress plugin or theme."
 msgstr ""
 
-#: settings.php:524 settings.php:541
+#: settings.php:524
+#: settings.php:541
 msgid "Export now"
 msgstr ""
 
