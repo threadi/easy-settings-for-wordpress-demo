@@ -28,8 +28,6 @@ jobs:
           rm -fr releases
           rm -fr build
 
-      - uses: anchore/sbom-action@v0
-
       - name: Generate autoloader
         run: composer dump-autoload -oa --no-dev
 
@@ -61,6 +59,8 @@ jobs:
         run: |
           rm .gitattributes
           rm phpcs.xml.dist
+
+      - uses: anchore/sbom-action@v0
 
       - name: Run PCP check
         uses: wordpress/plugin-check-action@v1
